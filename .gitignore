@@ -8,11 +8,9 @@ package-lock.json
 *.pyc
 auto_gpt_workspace/*
 *.mpeg
-.env
 azure.yaml
 ai_settings.yaml
 last_run_ai_settings.yaml
-.vscode
 .idea/*
 auto-gpt.json
 log.txt
@@ -130,7 +128,6 @@ celerybeat.pid
 
 # Environments
 .direnv/
-.env
 .venv
 env/
 venv*/
@@ -164,3 +161,5 @@ openai/
 
 # news
 CURRENT_BULLETIN.md
+config.bat
+node_modules
